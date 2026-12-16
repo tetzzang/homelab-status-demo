@@ -1,0 +1,13 @@
+version: "2.4"
+services:
+  homelab-status:
+    build: .
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    restart: "no"
+    ports:
+      - "${STATUS_BIND:-127.0.0.1}:19475:19475"
+    command: ["--config", "/config/checks.json", "--bind", "0.0.0.0", "--allow-host", "${STATUS_BIND:-127.0.0.1}"]
+    volumes:
+      - ./config.nas.json:/config/checks.json:ro

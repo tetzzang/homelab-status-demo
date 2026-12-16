@@ -1,0 +1,11 @@
+{
+  "title": "홈랩 · 설정 예시",
+  "interval": 30,
+  "ttlSeconds": 120,
+  "checks": [
+    {"name":"서버 A","group":"장비","kind":"pending","hint":"전원 및 수집 경로를 확인하세요. 실제 연결 확인 전까지 상태는 미정입니다."},
+    {"name":"서비스 A","group":"서비스","kind":"pending","dependsOn":"서버 A","hint":"검증한 내부 상태 확인 URL을 입력하세요."},
+    {"name":"NAS","group":"장비","kind":"pending","hint":"관리 화면과 디스크 상태는 별개입니다."},
+    {"name":"게임 서버","group":"서비스","kind":"pending","hint":"실제 게임 접속은 별도로 확인하세요."}
+  ]
+}

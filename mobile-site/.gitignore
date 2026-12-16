@@ -1,0 +1,6 @@
+dist/
+.openai/
+.dev.vars*
+.env*
+.wrangler/
+node_modules/
